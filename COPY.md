@@ -166,3 +166,63 @@ Leanna may be a lion, but she knows what she wants: fresh meat from her favorite
 > - It should also run on Game Boy Color and Advance in compatibility mode (not tested yet).
 
 
+
+## rayne-the-rogue-2-arduboy
+<!-- Rayne the Rogue 2 (Arduboy) -->
+### blurb
+A maze-chase action roguelike for the Arduboy. Die, spend your coins in the shop, and try again until you reach the magic lamp.
+### description
+After barely escaping the dragon's lairs, Rayne travelled the world in search of the next big adventure. Then came a rumour of a magic lamp hidden deep in a castle, guarded by vicious creatures that hunt down any interloper. Help Rayne find a way through the castle and avoid the beasts to reach the lamp.
+
+Rayne the Rogue 2 is a fast, Pac-Man-style maze chase wrapped in a roguelike. You start each run with very little. Collect the treasure on every level, dodge the four castle guards, and push as deep as you can. When you fall, you go back to the shop and spend the coins you collected on new skills, so your next run goes further. The goal is level 20, where the magic lamp is waiting.
+
+## Features
+- **Four castle guards**, each with its own way of hunting you. They scatter, chase and flee in waves, and get faster as the levels climb.
+- **Potions**: fire (scares and burns the guards), invisibility, speed and illusion (a decoy that pulls the guards away).
+- **Rings** you find and equip, with a few charges each: invisibility, illusion, speed and fire.
+- **Traps** from level 5 on: cold traps slow you, freeze traps stop you in place, bomb traps hurt. Sense and disarm them with the right skill.
+- **The shop**: spend coins on Magic Shield, Luck, Resistance and Sense and Disarm.
+- **Relics**: each one can only be found once, so hunt them all down.
+- **One saved game** kept on your Arduboy. Your coins, upgrades and relics carry over between runs.
+
+## The demo
+The free demo is the first 5 levels with one life, no shop and no saves. Share it with your friends: you are welcome to pass the demo on, unmodified.
+
+## Playing it
+- **Arduboy and Arduboy FX**: open the `.arduboy` file with Arduboy Toolbox (or any Arduboy game loader) and upload it.
+- **Emulators**: Arduboy emulators such as ProjectABE can load the `.arduboy` file too.
+
+## Controls
+- **D-pad**: move (Rayne keeps going in the last direction)
+- **B**: use the left ring
+- **A**: use the right ring / confirm
+- **A + B together**: pause
+- **A + B on the title screen**: delete the saved game (it asks first)
+
+
+## cr8zy-arduboy
+<!-- CR8ZY (Arduboy) -->
+### blurb
+Crazy 8s for the Arduboy. Match the top card, play your 8s wild, and be first out. Play a friend, or take on Easy, Medium and Hard computer players.
+### description
+CR8ZY is the classic card game Crazy 8s for the Arduboy. Match the top card of the discard pile by suit or number, play an 8 to change the suit, and be the first to get rid of every card. The cards left in the other hands score points for the winner: first to 100 (2 players) or 200 (4 players) wins the game.
+
+## Features
+- **2 or 4 players.** Every seat is a human (pass and play on one Arduboy) or a computer.
+- **Three computer players**: Easy, Medium and Hard. The Hard player counts the cards.
+- **Options**: a draw limit (3 draws a turn) and special cards (2 makes the next player draw 2, jack skips, ace reverses play).
+- **Big, clear cards** with a sliding hand and a hint above the cursor for special cards.
+- **Saved games**: the game is kept on your Arduboy every turn, so you can CONTINUE where you left off.
+- **Sound on or off**, remembered by your Arduboy.
+
+## The demo
+The free demo is a quick 2 player game against a Medium computer player, first to 50, with no options and no saves. Share it with your friends: you are welcome to pass the demo on, unmodified and free of charge.
+
+## Playing it
+- **Arduboy and Arduboy FX**: open the `.arduboy` file with Arduboy Toolbox (or any Arduboy game loader) and upload it.
+- **Emulators**: Arduboy emulators such as ProjectABE can load the `.arduboy` file too.
+
+## Controls
+- **LEFT / RIGHT**: move the cursor over the discard pile, the draw pile and your cards
+- **A**: play the card, or draw
+- **B**: pause menu

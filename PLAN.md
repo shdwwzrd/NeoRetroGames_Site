@@ -20,7 +20,7 @@ Self-hosted GitHub Pages site at https://neoretro.games with (1) a list of all N
 - [x] Initial cards added (all "In Development", no covers/blurbs yet): Rayne the Rogue 2 (GBA, GBC, GB, Game Gear), Omega Horizon (GBA), Leanna the Lion (GB)
 - [x] Playdate cards added (In Development, no covers/blurbs): CR8ZY, Spades, Omega Horizon, Rayne the Rogue 2. CR8ZY and Spades are Card
 - [x] Old itch.io games removed from `games.json`; they'll be re-added later as new ports (with platforms)
-- [ ] Cover images: drop in `img/covers/<game-id>.png`, run `tools\apply-copy.bat`. Done: Tiles, Rayne 2 (GBA, GBC, GB, GB Arcade Version), Leanna (GB), Omega Horizon (GBA). Missing: Rayne 2 Game Gear + Playdate, Omega Horizon Playdate, CR8ZY, Spades
+- [ ] Cover images: drop in `img/covers/<game-id>.png`, run `tools\apply-copy.bat`. Done: Tiles, Rayne 2 (GBA, GBC, GB, GB Arcade Version), Leanna (GB), Omega Horizon (GBA). Missing: Rayne 2 Game Gear, Rayne 2 Arduboy + Playdate, Omega Horizon Playdate, CR8ZY, Spades
 - [ ] Cover files are ~2.5-3 MB each (~14 MB total); consider optimizing/shrinking before the repo grows
 - [ ] Blurbs for each card; Discord URL
 - [x] Pushed; site live on the github.io URL (404 gone)
@@ -32,6 +32,8 @@ Self-hosted GitHub Pages site at https://neoretro.games with (1) a list of all N
 - [ ] Add a `demo` entry per game: `"demo": { "system": "gb", "rom": "play/<id>/<file>" }` (`gb` runs GB and GBC)
 - [ ] Downloadable demo per game (baseline): host the demo file (ROM, or .pdx zip for Playdate) in `play/<id>/` and set `downloadUrl` in `games.json`
 - [x] Playdate demos: download-only (no browser play; EmulatorJS has no Playdate core)
+- [x] Rayne the Rogue 2 (Arduboy) card added with a downloadable demo (`play/rayne-the-rogue-2-arduboy/Rayne2_Demo.arduboy`, download-only). Needs a cover and screenshots
+- [x] CR8ZY (Arduboy) card added (2026-12-22): `cr8zy-arduboy`, download-only demo `play/cr8zy-arduboy/CR8ZY_Demo.arduboy` (2 player vs Medium CPU, first to 50, then pages about the full game and neoretro.games), 5 screenshots in `img/shots/cr8zy-arduboy/`. Needs a cover. Full game zip is in `..\NeoRetroGames_Releases\cr8zy-arduboy\`
 - [ ] Demo builds for each title (owner is working on these; limited content, distinct from the paid ROM); place in `play/<game-id>/`. Start with Tiles (GBC)
 - [x] "Play demo" button on the game page opens the player (appears when the game has `demo`)
 
